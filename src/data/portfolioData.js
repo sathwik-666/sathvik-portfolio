@@ -15,8 +15,8 @@ export const profile = {
   email: 'sathwikshetty16@gmail.com',
   githubUrl: 'https://github.com/sathwik-666',
   linkedinUrl: 'https://www.linkedin.com/in/sathvikshetty369/',
-  // Path to the actual PDF inside the public/ folder (spaces URL-encoded)
-  resumeUrl: '/my%20resume.pdf',
+  // Path to the actual PDF inside the public/ folder (respects Vite base path on GitHub Pages)
+  resumeUrl: `${import.meta.env.BASE_URL}my%20resume.pdf`,
   resumeFileName: 'Sathvik-Shetty-Resume.pdf',
 };
 
